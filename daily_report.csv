@@ -1,4 +1,34 @@
 id,title,url,score,extraction_date
+50684523,Reading unreadable tapes: A universal reader for mini QIC cartridges,https://dmitrybrant.com/2026/11/28/mini-qic-universal-reader,44,2026-12-01 14:52:42
+50702171,A Visual Guide to Agent Harnesses,https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses,385,2026-12-01 14:52:42
+50706635,Writing a paper is no longer a signal,https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/,315,2026-12-01 14:52:42
+50707490,Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second,https://bel.belfortlabs.com/,225,2026-12-01 14:52:42
+50708988,Why is the keyboard and telephone numbers in a different order? (2020),https://retrocomputing.stackexchange.com/questions/15611,125,2026-12-01 14:52:42
+50709585,Post-quantum cryptography is still safe,https://blog.cloudflare.com/pq-is-still-safe/,171,2026-12-01 14:52:42
+50685007,Chez Scheme from a Clojurian Perspective,https://get-aksh.com/blog/chez-from-a-clojurian-perspective,52,2026-12-01 14:52:41
+50686422,Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing,https://github.com/Th0rgal/satmux,139,2026-12-01 14:52:41
+50688056,The Exponential Rise of Agent Instruction Files,https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html,41,2026-12-01 14:52:41
+50701614,"Finding and fixing Android memory leaks with Perfetto, SQL, and AI agents",https://perfetto.dev/blog/hunting-android-memory-leaks,4,2026-12-01 14:52:41
+50705136,CrowdGPT – A Collaboratively Trained AI,https://www.crowdgpt.net/,537,2026-12-01 14:52:41
+50706614,Usb2shell: Root on Linux from a USB Plug-In,https://usb2shell.com/,326,2026-12-01 14:52:41
+50707904,Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf],https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf,291,2026-12-01 14:52:41
+50708657,Advent of Puzzles – An advent calendar with 25 logic puzzles,https://adventofpuzzles.io/,302,2026-12-01 14:52:41
+50712416,Hetzner Inference API,https://www.hetzner.com/ai/inference-api/,350,2026-12-01 14:52:41
+50680403,'Big fat lady' hawk who ate too many chickens to fly soars free once again,https://www.cbc.ca/radio/asithappens/hefty-hawk-released-9.7439479,67,2026-12-01 14:52:40
+50687678,Adhesive coatings in naval archaeology: Materials from Roman Republican wreck,https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2026.1758862/full,15,2026-12-01 14:52:40
+50709211,Red heads are linked to a mutation that makes them resistant to anesthesia (2024),https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia,249,2026-12-01 14:52:40
+50710269,Cloudflare Clairic System One Extraction Models Are Now Open-Weight,https://blog.cloudflare.com/open-clairic/,230,2026-12-01 14:52:40
+50707834,Initial Assessment of Anthropic's Findings on Lattice Cryptography,https://cirg.org/statements/1/,736,2026-12-01 14:52:39
+50707866,Best Buy Putting 4K UHD Discs Back on Store Shelves,https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/,548,2026-12-01 14:52:39
+50713737,Baggins End,https://www.bagginsend.net/,38,2026-12-01 14:52:39
+50699056,Nuclear magnetic resonance on a single atom with a local probe,https://www.nature.com/articles/s41467-026-78801-5,22,2026-12-01 14:52:38
+50712373,Bob's Company,https://lucumr.pocoo.org/2026/11/28/bob/,319,2026-12-01 14:52:38
+50713342,Goals don't work. Rely on your values,https://adam.ci/train/goals-do-not-work/,115,2026-12-01 14:52:38
+50713581,Show HN: A GUI for polishing the text your coding agent writes,https://draftmux.raine.dev/,99,2026-12-01 14:52:38
+50713966,Squashfs: Fix a lot of AI issues and AI style issues,https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html,156,2026-12-01 14:52:38
+50714812,Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad,https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/,101,2026-12-01 14:52:38
+50714945,Advent of Code 2026,https://adventofcode.com/2026,185,2026-12-01 14:52:38
+50715275,Micromorts – visualizing your chances of dying doing everyday activities,https://hugo0.com/micromorts,15,2026-12-01 14:52:38
 50665337,The Math Behind Counter-Strike Surfing,https://healeycodes.com/the-math-behind-counter-strike-surfing,345,2026-11-30 06:50:10
 50680841,"""This message has been on the screen for almost two hours now.""",https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/,258,2026-11-30 06:50:10
 50687448,"Borland's DOS compilers, rebuilt from their own binaries",https://github.com/abedegno/borland-reborn,224,2026-11-30 06:50:10
