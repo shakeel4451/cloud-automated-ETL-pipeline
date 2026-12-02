@@ -1,4 +1,32 @@
 id,title,url,score,extraction_date
+50731233,SubQSavant: 4M Context Window LLM,https://subq.ai/,29,2026-12-02 20:36:05
+50733228,OverTheWire War Games,https://overthewire.org/wargames/,19,2026-12-02 20:36:05
+50727977,Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor,https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244,1,2026-12-02 20:36:04
+50730725,"Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/,66,2026-12-02 20:36:04
+50732125,Gemini 4 Live and Gemini 4 Live Translate,https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/,97,2026-12-02 20:36:04
+50732321,Ford Recalls over 700k Cars After Two Deaths from Carbon Monoxide Poisoning,https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8,111,2026-12-02 20:36:04
+50732698,How I Made a RISC-V CPU in Minecraft,https://www.pureengineering.com/projects/verilog-to-redstone-chip-compiler/,17,2026-12-02 20:36:04
+50733106,Kagi Us-East4 Outage,https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95,67,2026-12-02 20:36:04
+50735274,How we secure Figma's multiplayer agent platform,https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/,5,2026-12-02 20:36:04
+50707119,"John V. Blankenbaker, the maker of the Kenbak-1 computer, has died",https://www.kenbak.com/johnblankenbaker,24,2026-12-02 20:36:03
+50728302,Don't Trust People Who Talk Like This,https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this,782,2026-12-02 20:36:03
+50730306,"Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",https://pryzmera.com/,38,2026-12-02 20:36:03
+50732593,Fortnite is now available on Linux through Proton,https://twitter.com/FortniteStatus/status/2128130519758234032,109,2026-12-02 20:36:03
+50733470,A Counterexample to the Invariant Subspace Problem on ℓ²,https://www.alphaxiv.org/abs/2612.invariant-subspace-problem-counterexample,17,2026-12-02 20:36:03
+50733695,NPM crossed 1T monthly downloads in September,https://jonchurch.com/npm-global-trend/,27,2026-12-02 20:36:03
+50701715,Getting to Go: The Journey of Go's Garbage Collector,https://go.dev/blog/ismmkeynote,14,2026-12-02 20:36:02
+50726701,CellGemma – Model built to help accelerate discovery of new cancer therapies,https://deepmind.google/models/gemma/cellgemma/,537,2026-12-02 20:36:02
+50730556,Nvidia Partners with SpaceX to Launch Datacenters into Space,https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880,143,2026-12-02 20:36:02
+50731215,Finding faster quantum algorithms with agents and formal verification,https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/,70,2026-12-02 20:36:02
+50733215,AI Adoption Is an Org Design Problem,https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem,37,2026-12-02 20:36:02
+50732263,Apple honors Warren Buffett on their homepage,https://www.apple.com,119,2026-12-02 20:36:01
+50732761,Subminute CI,https://engineering.moab.com/posts/subminute-ci/,96,2026-12-02 20:36:01
+50732864,The end of freelance web development,https://marcarea.com/weblog/2026/11/04/ai-and-me,176,2026-12-02 20:36:01
+50733552,Amber Eye: a Slay the Spire engine approaching top-level play,https://8e9f.github.io/amber_eye/,88,2026-12-02 20:36:01
+50733624,Zig gets improved float parser/formatter,https://codeberg.org/ziglang/zig/pulls/37793,76,2026-12-02 20:36:01
+50733838,Truss: A programming language optimized for agent-written software,https://github.com/finiteloop/truss,47,2026-12-02 20:36:01
+50734452,What to Make of the NSA Advisory,https://words.filippo.io/nsa-advisory/,54,2026-12-02 20:36:01
+50730738,NSA advises immediate transition to post-quantum cryptography,https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/,1104,2026-12-02 20:36:00
 50684523,Reading unreadable tapes: A universal reader for mini QIC cartridges,https://dmitrybrant.com/2026/11/28/mini-qic-universal-reader,44,2026-12-01 14:52:42
 50702171,A Visual Guide to Agent Harnesses,https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses,385,2026-12-01 14:52:42
 50706635,Writing a paper is no longer a signal,https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/,315,2026-12-01 14:52:42
