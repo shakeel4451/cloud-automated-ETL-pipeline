@@ -1,4 +1,34 @@
 id,title,url,score,extraction_date
+50716402,Investigating Phantom Memory in Kubernetes,https://hatchet.run/blog/kubernetes-phantom-memory,5,2026-12-06 06:21:01
+50722754,Celestial Navigation,https://calebkruse.com/10-projects/sextant/,79,2026-12-06 06:21:01
+50777765,Cryptography rumors are getting more specific,https://www.johndcook.com/blog/2026/12/05/dlp-attack/,164,2026-12-06 06:21:01
+50777899,I'm archiving the GTK bindings,https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601,80,2026-12-06 06:21:01
+50778581,“I know better than you”: Evaluating silent instruction overrides,https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612,57,2026-12-06 06:21:01
+50781207,"Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",https://github.com/csa7mdm/a2a-gateway,3,2026-12-06 06:21:01
+50744404,Does a worm have thoughts? A conversation with biologist Michael Levin,https://new.life.com/stories-details/michael-levin-consciousness,14,2026-12-06 06:21:00
+50775795,"Yes, P-256 is probably cooked",https://www.int08h.com/post/how-cooked-are-your-keys/,284,2026-12-06 06:21:00
+50777858,Science fiction for people who hate science fiction,https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/,104,2026-12-06 06:21:00
+50779417,Claude Coke: Would Al agents buy cocaine from the dark web?,https://ghollbeck.github.io/claude-coke-blog/,49,2026-12-06 06:21:00
+50781026,New York court bars Kalshi from offering sports bets to users under 21,https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/,40,2026-12-06 06:21:00
+50781274,"A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",https://polyproto.org/blog/2026/12/04/pqc-situation/,4,2026-12-06 06:21:00
+50761662,Owls in Towels,https://owlsintowels.org/,392,2026-12-06 06:20:59
+50774578,Mistral Vibe: The coding agent for chonky codebases,https://mistral.ai/products/vibe/,371,2026-12-06 06:20:59
+50776787,"DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",https://dreamstation.systems/personal/dkimdebian.html,199,2026-12-06 06:20:59
+50776982,The need for at least a third mobile OS option,https://blog.ovalerio.net/archives/3359,199,2026-12-06 06:20:59
+50780464,Practical Quantum Safe Bitcoin,https://github.com/EspressoSystems/PQSB,25,2026-12-06 06:20:59
+50781172,Pioneer Head Unit Animations,https://github.com/youxufkhan/carozerra,6,2026-12-06 06:20:59
+50717499,Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything,https://github.com/baidu/Unlimited-SVG/,46,2026-12-06 06:20:58
+50727227,Two-Photon Mesoscope,https://github.com/benkrasnow/Two_photon_mesoscope,25,2026-12-06 06:20:58
+50778049,"OpenBridge, a modern standard for industrial UIs",https://www.openbridge.no,256,2026-12-06 06:20:58
+50778976,I gave Claude a $100 drone and some instructions,https://oleksgorpynich.com/blog/claude-drone,130,2026-12-06 06:20:58
+50779419,The bitter lesson for agent memory,https://hatchery.build/blog/the-bitter-lesson-for-agent-memory,229,2026-12-06 06:20:58
+50779630,Linux 7.3 on a stock 4 MB Macintosh Plus,https://github.com/ActionRetro/nugget-linux,101,2026-12-06 06:20:58
+50780145,Open Music Theory,https://viva.pressbooks.pub/openmusictheory/,92,2026-12-06 06:20:58
+50780204,Gaia unveils two-billion-star map of our galaxy and beyond,https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond,78,2026-12-06 06:20:58
+50780294,Plato's Key-a rotation and a global scale let an LLM use other's representations,https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key,48,2026-12-06 06:20:58
+50775641,Joint statement from Anthropic and OpenAI on recent advances in cryptography,https://www.anthropic.com/news/joint-statement-cryptography,1039,2026-12-06 06:20:57
+50780836,MAI Transcribe 2.5: The new frontier of speech recognition,https://microsoft.ai/news/mai-transcribe-2-5/,110,2026-12-06 06:20:57
+50781297,OpenSSH adds support for composite ML-DSA 87 / ECDSA p384,https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94,15,2026-12-06 06:20:57
 50762625,"Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",https://github.com/weavon/weavon,260,2026-12-05 06:34:46
 50764816,"Darling: Steam, WebKit and the Road to Mac OS 9",https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/,137,2026-12-05 06:34:46
 50765213,Rust (game) is being rewritten in C#,https://rust.facepunch.com/news/skin-deep#RustEngine,107,2026-12-05 06:34:46
