@@ -1,4 +1,33 @@
 id,title,url,score,extraction_date
+50807594,Security Update Regarding HashiCorp CI Systems,https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844,785,2026-12-09 10:11:08
+50745221,Solving the 1B Concurrent Connections (C1B) Problem on My Laptop,https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/,172,2026-12-09 10:11:07
+50753473,Cracking the code: How eggshells balance being protective yet breakable,https://penntoday.upenn.edu/news/how-eggshells-are-strong-but-breakable,5,2026-12-09 10:11:07
+50784250,The drive to 'daylight' London's buried waterways,https://www.theguardian.com/environment/2026/dec/06/london-buried-rivers-should-we-dig-them-up-daylight,32,2026-12-09 10:11:07
+50800730,The War Thunder Forum Closure,https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315,166,2026-12-09 10:11:07
+50810882,The EU is sneaking Chat Control through the backdoor,https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance,890,2026-12-09 10:11:07
+50811208,Updates to our Usage Policy and cyber safeguards for cryptanalysis,https://claude.com/changelog/cyber-safeguards-cryptanalysis,175,2026-12-09 10:11:07
+50788503,Ed448 – Goldilocks and Elliptic Curve Cryptography,https://www.johndcook.com/blog/2026/12/06/ed448/,49,2026-12-09 10:11:06
+50804628,The New Autodidacts,https://yalereview.org/article/charlie-tyson-new-autodidacts,174,2026-12-09 10:11:06
+50810109,Plasma physics progress towards fusion energy,https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria,157,2026-12-09 10:11:06
+50810573,Life has seven secrets but I can only remember one at a time,https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can,272,2026-12-09 10:11:06
+50812260,I am curious about the anti-AI motivations,https://twitter.com/ID_AA_Carmack/status/2130364067005251907,156,2026-12-09 10:11:06
+50814250,Cloudflare CLI (cf) 1.0 is now generally available,https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/,189,2026-12-09 10:11:06
+50820041,We Are All Playable Characters,https://asteriskmag.com/issues/16/we-are-all-playable-characters,6,2026-12-09 10:11:06
+50773150,Why did big pharmaceutical companies abandon antibiotics?,https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies,178,2026-12-09 10:11:05
+50782476,Lapis Lazuli Found in Japan for First Time in Niigata,https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/,77,2026-12-09 10:11:05
+50806994,Local LLM development is here?,https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/,372,2026-12-09 10:11:05
+50810899,"State of AI, 2026",https://openrouter.ai/state-of-ai/2026,470,2026-12-09 10:11:05
+50813095,Vega,https://www.nianticspatial.com/blog/vega,412,2026-12-09 10:11:05
+50818230,Building a networking switch ASIC chip,https://essenceia.github.io/projects/expresso/,58,2026-12-09 10:11:05
+50818260,Daemonless.io: Over 160 native FreeBSD OCI containers,https://daemonless.io/,57,2026-12-09 10:11:05
+50771154,Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256,https://twitter.com/paulmillr/status/2129049156719427881,138,2026-12-09 10:11:04
+50780575,The 10 Levels of Shader Math,https://fragcoord.xyz/t/tf1bv2g5,57,2026-12-09 10:11:04
+50809071,On Donald Knuth’s lecture “Claude and The Art of Computer Programming”,https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end,881,2026-12-09 10:11:04
+50810966,Nano Banana 3,https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/,1072,2026-12-09 10:11:04
+50813672,Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad,https://web.eecs.umich.edu/~paulgrub/essay.html,349,2026-12-09 10:11:04
+50818663,Kodak Revives Microfilm for Long-Term Records Preservation,https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/,120,2026-12-09 10:11:04
+50819142,The Intel 8087 chip: logarithm algorithms,http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html,57,2026-12-09 10:11:04
+50818064,Anneal – Formal verification for Rust programs in Lean 4,https://github.com/google/anneal,325,2026-12-09 10:11:03
 50762214,Dehydrated tardigrades may be able to survive a millennium on Mars,https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars,100,2026-12-08 10:10:51
 50792816,So all software is free as in money now?,https://matduggan.com/so-all-software-is-free-as-in-money-now/,580,2026-12-08 10:10:51
 50794287,Tesla and SpaceX end talks over merger,https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2,355,2026-12-08 10:10:51
