@@ -1,4 +1,33 @@
 id,title,url,score,extraction_date
+50854178,How to get P-384 certificates from Let's Encrypt,https://sslboard.com/blog/p384-certificates-lets-encrypt.md/,248,2026-12-15 18:47:57
+50895419,Technical Review at Oxide,https://rfd.shared.oxide.computer/rfd/0801,482,2026-12-15 18:47:57
+50905670,A Programmable Firewall for Linux,https://pfw.sh/,30,2026-12-15 18:47:57
+50905945,Beal's Conjecture has been solved by OpenAI [pdf],https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf,31,2026-12-15 18:47:57
+50906896,"Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/,126,2026-12-15 18:47:57
+50866753,"""Christmascene"": A Christmas tree illuminated by quantum physics",https://www.admin.ch/en/newnsb/zxLuwCDmpUy5,58,2026-12-15 18:47:56
+50895017,Skydive,https://openai.com/index/meet-skydive/,1636,2026-12-15 18:47:56
+50906352,Spanish court has ordered Proton to comply with LaLiga's request and block sites,https://twitter.com/ProtonVPN/status/2132843995231666445,105,2026-12-15 18:47:56
+50906936,"ChatGPT: Chat, Work and Codex now share usage limits",https://help.openai.com/en/articles/6825453-chatgpt-release-notes,78,2026-12-15 18:47:56
+50907036,Winamp clone in a 55kb HTML file,https://github.com/webxos/webXOS/tree/main/mobileamp,12,2026-12-15 18:47:56
+50907117,Kyber – An OSS in-database reactivity engine for live queries in Postgres,https://kybersql.com/whitepaper,19,2026-12-15 18:47:56
+50907738,Stellantis to Pause Production at Nine North American Plants,https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html,39,2026-12-15 18:47:56
+50867706,Show HN: QR Torture Lab – 112 simulated QR code stress tests,https://threedollarqrcode.com/qr-print-lab/,26,2026-12-15 18:47:55
+50870037,"Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4,132,2026-12-15 18:47:55
+50870561,SoundSource 6.3 and New macOS Permissions,https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/,17,2026-12-15 18:47:55
+50887502,Polish Diacritics: How To?,https://www.twardoch.com/download/polishhowto/index.html,109,2026-12-15 18:47:55
+50899404,GPT-6.3 Astra is a beast at video creation and 3D modeling,https://simonwillison.net/2026/Dec/13/astra-is-a-beast/,868,2026-12-15 18:47:55
+50906326,HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering,https://arxiv.org/abs/2612.19018,24,2026-12-15 18:47:55
+50907564,Windows testing 2 new sub system NtBasic and TrustedApp,https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/,15,2026-12-15 18:47:55
+50872035,"Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html,78,2026-12-15 18:47:54
+50903585,Principles of Loop Engineering,https://jonathannen.com/principles-of-loop-engineering/,422,2026-12-15 18:47:54
+50905672,This Weight Does Not Spark Joy,https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/,66,2026-12-15 18:47:54
+50905922,Perplexity: The Browser in the Agent API,https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api,63,2026-12-15 18:47:54
+50906148,ZRuby: A Ruby Implementation in Zig,https://github.com/tenderlove/zruby,84,2026-12-15 18:47:54
+50906969,Sprites 2,https://docs.fly.io/sprites/sprites-2/overview,37,2026-12-15 18:47:54
+50905666,Go Contributions in the LLM Era,https://go.dev/blog/llm-era,122,2026-12-15 18:47:53
+50906571,Researcher releases iOS zero-day after no response from Apple,https://github.com/lostfnm/hotd0g,826,2026-12-15 18:47:53
+50906767,The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB,https://jo3-l.dev/posts/chonky-sdk/,65,2026-12-15 18:47:53
+50907779,"Fibmalloc, the new fastest general-purpose memory allocator",https://github.com/rfgplk/fibmalloc,58,2026-12-15 18:47:53
 50869724,AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors,https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/,641,2026-12-14 12:58:37
 50848756,New Written Message from Helen Keller Found in Montana,https://www.ktvq.com/news/jaw-dropping-message-from-helen-keller-among-findings-at-roundup-library,30,2026-12-14 12:58:36
 50872677,Opus and Sonnet keep breaking written rules in skills,https://ajaychavda.com/blog/turn-off-superpowers-frontier-models,246,2026-12-14 12:58:36
