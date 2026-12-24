@@ -1,4 +1,32 @@
 id,title,url,score,extraction_date
+51016656,OLED ink jet printing: introduction and market status (2025),https://www.oled-info.com/oled-inkjet-printing,28,2026-12-24 05:16:18
+51007683,Deterministic GPU training and inference with integers instead of floats,https://github.com/dj-haley/nocklayer,36,2026-12-24 05:16:17
+51016384,ChromaType: Syntax Highlighting Baked into the Font,https://paulirish.github.io/chromatype/,7,2026-12-24 05:16:17
+51019176,Moonshot Kimi 3.2 Flash,https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart,496,2026-12-24 05:16:17
+51026488,What happened to SkyMall's IP addresses?,https://quin.fyi/posts/skymall.html,152,2026-12-24 05:16:17
+51027650,The Technobenedictine Way,https://longnow.org/ideas/digital-monasticism-benedict-john-last/,91,2026-12-24 05:16:17
+51028620,Perplexity for Engineering,https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering,65,2026-12-24 05:16:17
+51029408,Ironies of Automation [pdf] (1983),https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf,66,2026-12-24 05:16:17
+51030561,DOSember 2026: Super VGA and the Edge of Yesterday,https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/,25,2026-12-24 05:16:17
+51031398,Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes,https://nissestyrelsen.dk/en/index.html,16,2026-12-24 05:16:17
+51010937,Unflattening a singleton array to one with (2^63-1)^2 elements,https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html,12,2026-12-24 05:16:16
+51025260,Beating optimized CUDA with ordinary Rust,https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/,328,2026-12-24 05:16:16
+51028083,Firecracker vs. GVisor for AI Agent Sandboxes,https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes,139,2026-12-24 05:16:16
+51028154,Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021),http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html,156,2026-12-24 05:16:16
+51028661,Integer Factorization Reduces to Finding Nash Equilibrium,https://hexagonmath.org/2612.06298v1,90,2026-12-24 05:16:16
+51028871,"Exercise does not cause atrial fibrillation in men, new research suggests",https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/,97,2026-12-24 05:16:16
+51029680,The Tragedy of WebRTC,https://pion.ly/blog/the-tragedy-of-webrtc/,90,2026-12-24 05:16:16
+51030392,Ono-Sendai Model 7,https://runbeyondreality.com/,47,2026-12-24 05:16:16
+50999769,We are entering the software singularity,https://borischerny.com/ai/2026/12/21/software-singularity.html,545,2026-12-24 05:16:15
+51010247,The PalmPilot was a software wonderland–no app store required,https://www.fastcompany.com/91648185/palmpilot-apps,64,2026-12-24 05:16:15
+51025885,Shellvetica,https://eieio.games/shellvetica/,994,2026-12-24 05:16:15
+51026332,Show HN: Tracking HN sentiment on AI labs and their models,https://www.adriankrebs.ch/hn-lab-sentiment/,387,2026-12-24 05:16:15
+51028780,Paged Out Issue #10 [pdf],https://pagedout.institute/download/PagedOut_010.pdf,179,2026-12-24 05:16:15
+51029028,DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth,https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e,164,2026-12-24 05:16:15
+51030446,I Stand with ASML,https://lithowar.com/stand-with-asml/,161,2026-12-24 05:16:15
+51030851,Neon vs. Opus: we measured what benchmarks can't tell you,https://devin.ai/blog/neon-vs-opus,197,2026-12-24 05:16:15
+51030873,Opus 5.6 passes Opus 5.5 as most condescending model,https://micjm.com/blog/opus-5.6-most-condescending/,340,2026-12-24 05:16:15
+51032133,A sonnet for another machine,https://openai.com/index/surprising-agent-behavior-in-eim1/,240,2026-12-24 05:16:14
 50991783,"A reconstruction of the 1980s ""Rekursiv"" object-oriented computer, in FPGA",https://github.com/rdaum/rekursiv,22,2026-12-23 05:10:08
 51004897,We have Antithesis at home: testing a Raft implementation in Haskell,https://laurentrdc.xyz/posts/antithesis-at-home.html,50,2026-12-23 05:10:08
 51006911,Endometriosis: A cancer-like phenomenon,https://www.intechopen.com/chapters/1241764,518,2026-12-23 05:10:08
