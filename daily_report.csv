@@ -1,4 +1,32 @@
 id,title,url,score,extraction_date
+51048204,"A V.92 software modem that connects to real modems, plus the BBS",https://github.com/D-Modem,65,2026-12-26 04:58:11
+51049698,"Ladybird 2026.52.0 (alpha); password manager improvements, among others",https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0,150,2026-12-26 04:58:11
+51051727,How Google builds a data center supply chain AI platform with ADK and MCP,https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/,57,2026-12-26 04:58:11
+51051890,Show HN: Rogue – Edit open-weight language models without using a refusal vector,https://github.com/italianconcerto/roguelm,76,2026-12-26 04:58:11
+51053113,Hy4.1 Flash,https://github.com/Tencent-Hunyuan/Hy4.1-flash,134,2026-12-26 04:58:11
+51053188,Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails,https://twitter.com/_sholtodouglas/status/2136543791209455758,274,2026-12-26 04:58:11
+51055548,Hardening Neural Networks for Space,https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/,27,2026-12-26 04:58:11
+51047663,C-Portify: USB-B to USB-C conversion kit,https://github.com/1c3d1v3r/C-Portify,171,2026-12-26 04:58:10
+51048642,The Teletext Museum,https://teletext.mb21.co.uk/,58,2026-12-26 04:58:10
+51049767,Post-Millennium Problem 1,https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/,122,2026-12-26 04:58:10
+51050196,Found a backdoor on my NixOS laptop,https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793,544,2026-12-26 04:58:10
+51051835,Leonard Bernstein – What is a Melody? [video],https://www.youtube.com/watch?v=rytQgMhjh5I,86,2026-12-26 04:58:10
+51052301,Challenging projects every programmer should try (2019),https://austinhenley.com/blog/challengingprojects.html,155,2026-12-26 04:58:10
+51055724,Dolphin Progress Release 2612,https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/,86,2026-12-26 04:58:10
+51057482,"Ten years of indie hacking, killed by AI",https://www.coryzue.com/writing/the-end-of-an-era/,7,2026-12-26 04:58:10
+51046184,A proposal for a new KDE design system,https://thelibre.news/a-proposal-for-a-new-kde-styling-system/,135,2026-12-26 04:58:09
+51049398,The Grug Brained Developer (2022),https://grugbrain.dev/,609,2026-12-26 04:58:09
+51051998,World's largest telescope dome perform its first half-turn,https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912,103,2026-12-26 04:58:09
+51053272,I Built a Ruby Compiler,https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/,120,2026-12-26 04:58:09
+51053511,"Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",https://github.com/daedlock/hyperbox,144,2026-12-26 04:58:09
+51054983,Evil Attractor States in LLMs,https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms,145,2026-12-26 04:58:09
+51056331,In-browser STM32 bare metal Arduino-like IDE,https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/,21,2026-12-26 04:58:09
+51056536,"The Coming Technological Singularity, Vernor Vinge (1993)",https://mindstalk.net/vinge/vinge-sing.html,13,2026-12-26 04:58:09
+51050669,Inference Cooperative,https://docs.inference.coop/,322,2026-12-26 04:58:08
+51052051,Freenet 1.0,https://freenet.org/about/news/freenet-1-0/,870,2026-12-26 04:58:08
+51052363,Astronauts conduct Christmas Eve spacewalk to repair ISS,https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/,148,2026-12-26 04:58:08
+51054657,150 Years of the Telephone,https://spectrum.ieee.org/ieee-150-years-telephone,73,2026-12-26 04:58:08
+51055742,Thin NbP wires outperform copper in computer chips,https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/,32,2026-12-26 04:58:08
 51021064,Cutting files is a broken abstraction,https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/,59,2026-12-25 04:59:23
 51024401,Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit,https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit,37,2026-12-25 04:59:23
 51034656,Show HN: Wikimile: Pokémon Go for Wikipedia,https://wikimile.com/,63,2026-12-25 04:59:23
